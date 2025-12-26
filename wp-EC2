@@ -1,0 +1,29 @@
+Steps for create wordpress website by using AWS EC2 instance are as follows
+
+launch instance EC2
+select AMI wordpress by bitnami
+instance type t2.micro
+key-pair generate new key and after giving name download as .pem
+network allow http (80) and SSH (22)
+after completing above steps launch instance
+
+Get public ip
+EC2 instance copy public ipv4 address
+View wordpress website as http://public-ipv4-address
+wordpress admin login as http://public-ipv4-address/wp-admin
+
+Get Admin password
+download putty for windows
+open puttygen
+load .pem key
+save private-key then download as .ppk
+
+connect via Putty
+hostname:admin@pub-ipv4
+Auth->browse .ppk
+login
+
+Run 
+sudo cat /home/bitnami/bitnami_credential
+
+See result wordpress website is launched and EC2 instance is running
